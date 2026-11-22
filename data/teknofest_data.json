@@ -1,0 +1,453 @@
+{
+  "default_info": {
+    "Yarışma Hakkında": "İlgili yarışma kategorisi teknofest.org üzerinde tanımlı alanlarda projelerin geliştirilmesini hedefler.",
+    "Derece Listesi": "Dereceye giren takımlar yarışma finallerinin ardından açıklanmaktadır.",
+    "Yarışma Takvimi": [
+      {
+        "asama": "Son Başvuru Tarihi",
+        "tarih": "2026-06-19 17:00:00"
+      }
+    ],
+    "Yarışma Ödülleri": "Kategoriye özel derece ödülleri ve başarı sertifikaları verilmektedir.",
+    "Yarışma Şartnamesi": "Genel yarışma kuralları KYS portalında yer almaktadır.",
+    "Rapor Şablonları": "Rapor formatları KYS paneli üzerinden temin edilmektedir.",
+    "Yarışma Dökümanları": "Teknik şartname ve ek belgeler dokümanlar sekmesinde yayınlanmaktadır.",
+    "Yarışma Grubu": "İletişim T3 Vakfı KYS duyuru kanalları üzerinden sağlanır.",
+    "Yarışma Destekleri": "Finalist takımlara konaklama, ulaşım ve malzeme desteği verilir."
+  },
+  "competitions": {
+    "N'SOSYAL İnovasyon Yarışması": {
+      "url": "https://www.teknofest.org/tr/yarismalar/nsosyal-inovasyon-yarismasi/",
+      "verified": true,
+      "Yarışma Hakkında": "Sosyal sorunlara yenilikçi, sürdürülebilir ve teknoloji odaklı çözümler üretmeyi amaçlayan yarışmadır.",
+      "Derece Listesi": "Dereceye giren takımlar jüri değerlendirmesinin ardından KYS paneli üzerinden açıklanacaktır.",
+      "Yarışma Takvimi": [
+        {
+          "asama": "Yarışma Son Başvuru Tarihi",
+          "tarih": "2026-08-21 23:59:59"
+        },
+        {
+          "asama": "Teknik Rapor Teslimi",
+          "tarih": "2026-08-24 17:00:00"
+        },
+        {
+          "asama": "Teknik Rapor Sonuçlarının Duyurulması",
+          "tarih": "2026-09-02 23:59:59"
+        },
+        {
+          "asama": "Mentörlük ve Proje Geliştirme Süreci",
+          "tarih": "2026-09-07 23:59:59"
+        },
+        {
+          "asama": "Final Sunumlarının Teslimi",
+          "tarih": "2026-09-14 17:00:00"
+        },
+        {
+          "asama": "Jüri ve Katılımcılara Canlı Sunum",
+          "tarih": "2026-09-20 23:59:59"
+        },
+        {
+          "asama": "TEKNOFEST Şanlıurfa Finali",
+          "tarih": "2026-09-30 00:00:00"
+        }
+      ],
+      "Yarışma Ödülleri": "Birincilik: 100.000 TL | İkincilik: 70.000 TL | Üçüncülük: 50.000 TL.",
+      "Yarışma Şartnamesi": "Lise, Üniversite ve Üzeri kategorilerinde başvuru yapılabilir.",
+      "Rapor Şablonları": "Rapor formatları KYS paneli üzerinden sunulmaktadır.",
+      "Yarışma Dökümanları": "Proje Başvuru Kılavuzu ve Değerlendirme Kriterleri belgesi yayındadır.",
+      "Yarışma Grubu": "Tüm duyurular KYS duyuru kanalı üzerinden aktarılır.",
+      "Yarışma Destekleri": "Finale kalan takımlara konaklama ve ulaşım desteği verilir."
+    },
+    "5G & Yapay Zeka ile Akıllı Yol Güvenliği Yarışması": {
+      "url": "https://www.teknofest.org/tr/yarismalar/5g-yapay-zeka-ile-akilli-yol-guvenligi-yarismasi/",
+      "verified": true,
+      "Yarışma Hakkında": "5G haberleşme altyapısı ve yapay zeka algoritmaları kullanılarak akıllı yol güvenliği çözümlerinin geliştirilmesi hedeflenmektedir.",
+      "Derece Listesi": "Sonuçlar değerlendirme aşaması tamamlandıktan sonra KYS portalı üzerinden ilan edilecektir.",
+      "Yarışma Takvimi": [
+        {
+          "asama": "Yarışma Son Başvuru Tarihi",
+          "tarih": "2026-06-19 17:00:00"
+        },
+        {
+          "asama": "Ön Tasarım Raporu Teslimi",
+          "tarih": "2026-07-15 17:00:00"
+        },
+        {
+          "asama": "Kritik Tasarım Raporu Teslimi",
+          "tarih": "2026-08-20 17:00:00"
+        }
+      ],
+      "Yarışma Ödülleri": "Birincilik: 150.000 TL | İkincilik: 100.000 TL | Üçüncülük: 75.000 TL.",
+      "Yarışma Şartnamesi": "Takımlar en az 2, en fazla 8 kişiden oluşur.",
+      "Rapor Şablonları": "ÖTR ve KTR şablonları KYS portalı üzerinden indirilebilir.",
+      "Yarışma Dökümanları": "Teknik mimari kılavuzu portalda mevcuttur.",
+      "Yarışma Grubu": "Telegram / KYS paneli üzerinden yürütülmektedir.",
+      "Yarışma Destekleri": "Finalist takımlara 30.000 TL malzeme desteği sunulmaktadır."
+    },
+    "Dikey İnişli Roket Yarışması": {
+      "url": "https://www.teknofest.org/tr/yarismalar/dikey-inisli-roket-yarismasi/",
+      "verified": true,
+      "Yarışma Hakkında": "Yeniden kullanılabilir roket teknolojilerine yönelik, dikey iniş yapabilen roket sistemlerinin tasarlanıp geliştirilmesini hedefleyen yarışmadır.",
+      "Derece Listesi": "Dereceye giren takımlar, yarışma değerlendirme takvimi tamamlandıktan sonra KYS paneli ve resmi yarışma sayfası üzerinden ilan edilir.",
+      "Yarışma Takvimi": [
+        {
+          "asama": "TEKNOFEST 2026 Genel Yarışma Son Başvuru Tarihi",
+          "tarih": "2026-02-28 23:59:59"
+        }
+      ],
+      "Yarışma Ödülleri": "Ödül tutarları kategoriye göre değişmektedir (birden fazla alt kategori olabilir); güncel ve kesin tutarlar için resmi yarışma sayfasındaki 'Yarışma Ödülleri' tablosunu incele.",
+      "Yarışma Şartnamesi": "Yarışmaya özel teknik şartname, resmi yarışma sayfasında PDF olarak yayınlanmıştır.",
+      "Rapor Şablonları": "Rapor şablonları (ön tasarım raporu, sunum şablonu vb.) resmi yarışma sayfasının 'Rapor Şablonları' sekmesinde .docx/.pptx formatında yayınlanmaktadır.",
+      "Yarışma Dökümanları": "Teknik ek dokümanlar ve yarışmaya özel kurallar resmi yarışma sayfasının 'Yarışma Dokümanları' sekmesinde yayınlanmaktadır.",
+      "Yarışma Grubu": "Şartnamede yer almayan sorular için resmi yarışma sayfasındaki Google Grup bağlantısından ilgili mail grubuna katılman gerekiyor; sorular ve cevaplar tüm grup üyelerine açık şekilde paylaşılıyor.",
+      "Yarışma Destekleri": "Finalist takımlara malzeme desteği, mentorluk, teknik gezi, eğitim programları ve Teknolojinin Milli Takımları Destek Programı kapsamında ulaşım/konaklama desteği sağlanmaktadır."
+    },
+    "Biyoteknoloji İnovasyon Yarışması": {
+      "url": "https://www.teknofest.org/tr/yarismalar/biyoteknoloji-inovasyon-yarismasi/",
+      "verified": true,
+      "Yarışma Hakkında": "Biyoteknoloji alanında yenilikçi, sağlık ve çevre sorunlarına çözüm üretebilecek projelerin geliştirilmesini teşvik eden yarışmadır.",
+      "Derece Listesi": "Dereceye giren takımlar, yarışma değerlendirme takvimi tamamlandıktan sonra KYS paneli ve resmi yarışma sayfası üzerinden ilan edilir.",
+      "Yarışma Takvimi": [
+        {
+          "asama": "TEKNOFEST 2026 Genel Yarışma Son Başvuru Tarihi",
+          "tarih": "2026-02-28 23:59:59"
+        }
+      ],
+      "Yarışma Ödülleri": "Ödül tutarları kategoriye göre değişmektedir (birden fazla alt kategori olabilir); güncel ve kesin tutarlar için resmi yarışma sayfasındaki 'Yarışma Ödülleri' tablosunu incele.",
+      "Yarışma Şartnamesi": "Yarışmaya özel teknik şartname, resmi yarışma sayfasında PDF olarak yayınlanmıştır.",
+      "Rapor Şablonları": "Rapor şablonları (ön tasarım raporu, sunum şablonu vb.) resmi yarışma sayfasının 'Rapor Şablonları' sekmesinde .docx/.pptx formatında yayınlanmaktadır.",
+      "Yarışma Dökümanları": "Teknik ek dokümanlar ve yarışmaya özel kurallar resmi yarışma sayfasının 'Yarışma Dokümanları' sekmesinde yayınlanmaktadır.",
+      "Yarışma Grubu": "Şartnamede yer almayan sorular için resmi yarışma sayfasındaki Google Grup bağlantısından ilgili mail grubuna katılman gerekiyor; sorular ve cevaplar tüm grup üyelerine açık şekilde paylaşılıyor.",
+      "Yarışma Destekleri": "Finalist takımlara malzeme desteği, mentorluk, teknik gezi, eğitim programları ve Teknolojinin Milli Takımları Destek Programı kapsamında ulaşım/konaklama desteği sağlanmaktadır."
+    },
+    "Blokzincir Yarışması": {
+      "url": "https://www.teknofest.org/tr/yarismalar/blokzincir-yarismasi/",
+      "verified": true,
+      "Yarışma Hakkında": "Blokzincir (blockchain) teknolojisini kullanarak güvenlik, şeffaflık ve verimlilik sağlayan özgün çözümler geliştirilmesini amaçlayan yarışmadır.",
+      "Derece Listesi": "Dereceye giren takımlar, yarışma değerlendirme takvimi tamamlandıktan sonra KYS paneli ve resmi yarışma sayfası üzerinden ilan edilir.",
+      "Yarışma Takvimi": [
+        {
+          "asama": "TEKNOFEST 2026 Genel Yarışma Son Başvuru Tarihi",
+          "tarih": "2026-02-28 23:59:59"
+        }
+      ],
+      "Yarışma Ödülleri": "Ödül tutarları kategoriye göre değişmektedir (birden fazla alt kategori olabilir); güncel ve kesin tutarlar için resmi yarışma sayfasındaki 'Yarışma Ödülleri' tablosunu incele.",
+      "Yarışma Şartnamesi": "Yarışmaya özel teknik şartname, resmi yarışma sayfasında PDF olarak yayınlanmıştır.",
+      "Rapor Şablonları": "Rapor şablonları (ön tasarım raporu, sunum şablonu vb.) resmi yarışma sayfasının 'Rapor Şablonları' sekmesinde .docx/.pptx formatında yayınlanmaktadır.",
+      "Yarışma Dökümanları": "Teknik ek dokümanlar ve yarışmaya özel kurallar resmi yarışma sayfasının 'Yarışma Dokümanları' sekmesinde yayınlanmaktadır.",
+      "Yarışma Grubu": "Şartnamede yer almayan sorular için resmi yarışma sayfasındaki Google Grup bağlantısından ilgili mail grubuna katılman gerekiyor; sorular ve cevaplar tüm grup üyelerine açık şekilde paylaşılıyor.",
+      "Yarışma Destekleri": "Finalist takımlara malzeme desteği, mentorluk, teknik gezi, eğitim programları ve Teknolojinin Milli Takımları Destek Programı kapsamında ulaşım/konaklama desteği sağlanmaktadır."
+    },
+    "E-Ticaret Yarışması": {
+      "url": "https://www.teknofest.org/tr/yarismalar/e-ticaret-yarismasi/",
+      "verified": true,
+      "Yarışma Hakkında": "Dijital ticaret alanında yenilikçi iş modelleri ve teknolojik çözümler geliştirmeyi hedefleyen yarışmadır.",
+      "Derece Listesi": "Dereceye giren takımlar, yarışma değerlendirme takvimi tamamlandıktan sonra KYS paneli ve resmi yarışma sayfası üzerinden ilan edilir.",
+      "Yarışma Takvimi": [
+        {
+          "asama": "TEKNOFEST 2026 Genel Yarışma Son Başvuru Tarihi",
+          "tarih": "2026-02-28 23:59:59"
+        }
+      ],
+      "Yarışma Ödülleri": "Ödül tutarları kategoriye göre değişmektedir (birden fazla alt kategori olabilir); güncel ve kesin tutarlar için resmi yarışma sayfasındaki 'Yarışma Ödülleri' tablosunu incele.",
+      "Yarışma Şartnamesi": "Yarışmaya özel teknik şartname, resmi yarışma sayfasında PDF olarak yayınlanmıştır.",
+      "Rapor Şablonları": "Rapor şablonları (ön tasarım raporu, sunum şablonu vb.) resmi yarışma sayfasının 'Rapor Şablonları' sekmesinde .docx/.pptx formatında yayınlanmaktadır.",
+      "Yarışma Dökümanları": "Teknik ek dokümanlar ve yarışmaya özel kurallar resmi yarışma sayfasının 'Yarışma Dokümanları' sekmesinde yayınlanmaktadır.",
+      "Yarışma Grubu": "Şartnamede yer almayan sorular için resmi yarışma sayfasındaki Google Grup bağlantısından ilgili mail grubuna katılman gerekiyor; sorular ve cevaplar tüm grup üyelerine açık şekilde paylaşılıyor.",
+      "Yarışma Destekleri": "Finalist takımlara malzeme desteği, mentorluk, teknik gezi, eğitim programları ve Teknolojinin Milli Takımları Destek Programı kapsamında ulaşım/konaklama desteği sağlanmaktadır."
+    },
+    "Elektronik Harp Yarışması": {
+      "url": "https://www.teknofest.org/tr/yarismalar/elektronik-harp-yarismasi/",
+      "verified": true,
+      "Yarışma Hakkında": "Elektronik harp ve sinyal istihbaratı alanlarında özgün algoritma ve sistemlerin geliştirilmesini amaçlayan yarışmadır.",
+      "Derece Listesi": "Dereceye giren takımlar, yarışma değerlendirme takvimi tamamlandıktan sonra KYS paneli ve resmi yarışma sayfası üzerinden ilan edilir.",
+      "Yarışma Takvimi": [
+        {
+          "asama": "TEKNOFEST 2026 Genel Yarışma Son Başvuru Tarihi",
+          "tarih": "2026-02-28 23:59:59"
+        }
+      ],
+      "Yarışma Ödülleri": "Ödül tutarları kategoriye göre değişmektedir (birden fazla alt kategori olabilir); güncel ve kesin tutarlar için resmi yarışma sayfasındaki 'Yarışma Ödülleri' tablosunu incele.",
+      "Yarışma Şartnamesi": "Yarışmaya özel teknik şartname, resmi yarışma sayfasında PDF olarak yayınlanmıştır.",
+      "Rapor Şablonları": "Rapor şablonları (ön tasarım raporu, sunum şablonu vb.) resmi yarışma sayfasının 'Rapor Şablonları' sekmesinde .docx/.pptx formatında yayınlanmaktadır.",
+      "Yarışma Dökümanları": "Teknik ek dokümanlar ve yarışmaya özel kurallar resmi yarışma sayfasının 'Yarışma Dokümanları' sekmesinde yayınlanmaktadır.",
+      "Yarışma Grubu": "Şartnamede yer almayan sorular için resmi yarışma sayfasındaki Google Grup bağlantısından ilgili mail grubuna katılman gerekiyor; sorular ve cevaplar tüm grup üyelerine açık şekilde paylaşılıyor.",
+      "Yarışma Destekleri": "Finalist takımlara malzeme desteği, mentorluk, teknik gezi, eğitim programları ve Teknolojinin Milli Takımları Destek Programı kapsamında ulaşım/konaklama desteği sağlanmaktadır."
+    },
+    "Havacılıkta Yapay Zeka Yarışması": {
+      "url": "https://www.teknofest.org/tr/yarismalar/havacilikta-yapay-zeka-yarismasi/",
+      "verified": true,
+      "Yarışma Hakkında": "Havacılık sistemlerinde yapay zekâ destekli karar destek ve otonomi çözümleri geliştirilmesini hedefleyen yarışmadır.",
+      "Derece Listesi": "Dereceye giren takımlar, yarışma değerlendirme takvimi tamamlandıktan sonra KYS paneli ve resmi yarışma sayfası üzerinden ilan edilir.",
+      "Yarışma Takvimi": [
+        {
+          "asama": "TEKNOFEST 2026 Genel Yarışma Son Başvuru Tarihi",
+          "tarih": "2026-02-28 23:59:59"
+        }
+      ],
+      "Yarışma Ödülleri": "Ödül tutarları kategoriye göre değişmektedir (birden fazla alt kategori olabilir); güncel ve kesin tutarlar için resmi yarışma sayfasındaki 'Yarışma Ödülleri' tablosunu incele.",
+      "Yarışma Şartnamesi": "Yarışmaya özel teknik şartname, resmi yarışma sayfasında PDF olarak yayınlanmıştır.",
+      "Rapor Şablonları": "Rapor şablonları (ön tasarım raporu, sunum şablonu vb.) resmi yarışma sayfasının 'Rapor Şablonları' sekmesinde .docx/.pptx formatında yayınlanmaktadır.",
+      "Yarışma Dökümanları": "Teknik ek dokümanlar ve yarışmaya özel kurallar resmi yarışma sayfasının 'Yarışma Dokümanları' sekmesinde yayınlanmaktadır.",
+      "Yarışma Grubu": "Şartnamede yer almayan sorular için resmi yarışma sayfasındaki Google Grup bağlantısından ilgili mail grubuna katılman gerekiyor; sorular ve cevaplar tüm grup üyelerine açık şekilde paylaşılıyor.",
+      "Yarışma Destekleri": "Finalist takımlara malzeme desteği, mentorluk, teknik gezi, eğitim programları ve Teknolojinin Milli Takımları Destek Programı kapsamında ulaşım/konaklama desteği sağlanmaktadır."
+    },
+    "Hyperloop Geliştirme Yarışması": {
+      "url": "https://www.teknofest.org/tr/yarismalar/hyperloop-gelistirme-yarismasi/",
+      "verified": true,
+      "Yarışma Hakkında": "Yüksek hızlı vakumlu tüp ulaşım sistemi (Hyperloop) teknolojisine yönelik araç ve alt sistem tasarımlarının geliştirilmesini amaçlayan yarışmadır.",
+      "Derece Listesi": "Dereceye giren takımlar, yarışma değerlendirme takvimi tamamlandıktan sonra KYS paneli ve resmi yarışma sayfası üzerinden ilan edilir.",
+      "Yarışma Takvimi": [
+        {
+          "asama": "TEKNOFEST 2026 Genel Yarışma Son Başvuru Tarihi",
+          "tarih": "2026-02-28 23:59:59"
+        }
+      ],
+      "Yarışma Ödülleri": "Ödül tutarları kategoriye göre değişmektedir (birden fazla alt kategori olabilir); güncel ve kesin tutarlar için resmi yarışma sayfasındaki 'Yarışma Ödülleri' tablosunu incele.",
+      "Yarışma Şartnamesi": "Yarışmaya özel teknik şartname, resmi yarışma sayfasında PDF olarak yayınlanmıştır.",
+      "Rapor Şablonları": "Rapor şablonları (ön tasarım raporu, sunum şablonu vb.) resmi yarışma sayfasının 'Rapor Şablonları' sekmesinde .docx/.pptx formatında yayınlanmaktadır.",
+      "Yarışma Dökümanları": "Teknik ek dokümanlar ve yarışmaya özel kurallar resmi yarışma sayfasının 'Yarışma Dokümanları' sekmesinde yayınlanmaktadır.",
+      "Yarışma Grubu": "Şartnamede yer almayan sorular için resmi yarışma sayfasındaki Google Grup bağlantısından ilgili mail grubuna katılman gerekiyor; sorular ve cevaplar tüm grup üyelerine açık şekilde paylaşılıyor.",
+      "Yarışma Destekleri": "Finalist takımlara malzeme desteği, mentorluk, teknik gezi, eğitim programları ve Teknolojinin Milli Takımları Destek Programı kapsamında ulaşım/konaklama desteği sağlanmaktadır."
+    },
+    "Çelikkubbe Hava Savunma Sistemleri Yarışması": {
+      "url": "https://www.teknofest.org/tr/yarismalar/celikkubbe-hava-savunma-sistemleri-yarismasi/",
+      "verified": true,
+      "Yarışma Hakkında": "Hava savunma sistemleri alanında tespit, izleme ve müdahale çözümlerinin geliştirilmesini hedefleyen yarışmadır.",
+      "Derece Listesi": "Dereceye giren takımlar, yarışma değerlendirme takvimi tamamlandıktan sonra KYS paneli ve resmi yarışma sayfası üzerinden ilan edilir.",
+      "Yarışma Takvimi": [
+        {
+          "asama": "TEKNOFEST 2026 Genel Yarışma Son Başvuru Tarihi",
+          "tarih": "2026-02-28 23:59:59"
+        }
+      ],
+      "Yarışma Ödülleri": "Ödül tutarları kategoriye göre değişmektedir (birden fazla alt kategori olabilir); güncel ve kesin tutarlar için resmi yarışma sayfasındaki 'Yarışma Ödülleri' tablosunu incele.",
+      "Yarışma Şartnamesi": "Yarışmaya özel teknik şartname, resmi yarışma sayfasında PDF olarak yayınlanmıştır.",
+      "Rapor Şablonları": "Rapor şablonları (ön tasarım raporu, sunum şablonu vb.) resmi yarışma sayfasının 'Rapor Şablonları' sekmesinde .docx/.pptx formatında yayınlanmaktadır.",
+      "Yarışma Dökümanları": "Teknik ek dokümanlar ve yarışmaya özel kurallar resmi yarışma sayfasının 'Yarışma Dokümanları' sekmesinde yayınlanmaktadır.",
+      "Yarışma Grubu": "Şartnamede yer almayan sorular için resmi yarışma sayfasındaki Google Grup bağlantısından ilgili mail grubuna katılman gerekiyor; sorular ve cevaplar tüm grup üyelerine açık şekilde paylaşılıyor.",
+      "Yarışma Destekleri": "Finalist takımlara malzeme desteği, mentorluk, teknik gezi, eğitim programları ve Teknolojinin Milli Takımları Destek Programı kapsamında ulaşım/konaklama desteği sağlanmaktadır."
+    },
+    "Sağlıkta Yapay Zeka Yarışması": {
+      "url": "https://www.teknofest.org/tr/yarismalar/saglikta-yapay-zeka-yarismasi/",
+      "verified": true,
+      "Yarışma Hakkında": "Sağlık hizmetlerinde teşhis, tedavi ve hasta takibini destekleyen yapay zekâ çözümlerinin geliştirilmesini amaçlayan yarışmadır.",
+      "Derece Listesi": "Dereceye giren takımlar, yarışma değerlendirme takvimi tamamlandıktan sonra KYS paneli ve resmi yarışma sayfası üzerinden ilan edilir.",
+      "Yarışma Takvimi": [
+        {
+          "asama": "TEKNOFEST 2026 Genel Yarışma Son Başvuru Tarihi",
+          "tarih": "2026-02-28 23:59:59"
+        }
+      ],
+      "Yarışma Ödülleri": "Ödül tutarları kategoriye göre değişmektedir (birden fazla alt kategori olabilir); güncel ve kesin tutarlar için resmi yarışma sayfasındaki 'Yarışma Ödülleri' tablosunu incele.",
+      "Yarışma Şartnamesi": "Yarışmaya özel teknik şartname, resmi yarışma sayfasında PDF olarak yayınlanmıştır.",
+      "Rapor Şablonları": "Rapor şablonları (ön tasarım raporu, sunum şablonu vb.) resmi yarışma sayfasının 'Rapor Şablonları' sekmesinde .docx/.pptx formatında yayınlanmaktadır.",
+      "Yarışma Dökümanları": "Teknik ek dokümanlar ve yarışmaya özel kurallar resmi yarışma sayfasının 'Yarışma Dokümanları' sekmesinde yayınlanmaktadır.",
+      "Yarışma Grubu": "Şartnamede yer almayan sorular için resmi yarışma sayfasındaki Google Grup bağlantısından ilgili mail grubuna katılman gerekiyor; sorular ve cevaplar tüm grup üyelerine açık şekilde paylaşılıyor.",
+      "Yarışma Destekleri": "Finalist takımlara malzeme desteği, mentorluk, teknik gezi, eğitim programları ve Teknolojinin Milli Takımları Destek Programı kapsamında ulaşım/konaklama desteği sağlanmaktadır."
+    },
+    "Hareketli Uydu Terminali Yarışması": {
+      "url": "https://www.teknofest.org/tr/yarismalar/hareketli-uydu-terminali-yarismasi/",
+      "verified": true,
+      "Yarışma Hakkında": "Hareket hâlindeyken kesintisiz uydu haberleşmesi sağlayabilen terminal sistemlerinin geliştirilmesini hedefleyen yarışmadır.",
+      "Derece Listesi": "Dereceye giren takımlar, yarışma değerlendirme takvimi tamamlandıktan sonra KYS paneli ve resmi yarışma sayfası üzerinden ilan edilir.",
+      "Yarışma Takvimi": [
+        {
+          "asama": "TEKNOFEST 2026 Genel Yarışma Son Başvuru Tarihi",
+          "tarih": "2026-02-28 23:59:59"
+        }
+      ],
+      "Yarışma Ödülleri": "Ödül tutarları kategoriye göre değişmektedir (birden fazla alt kategori olabilir); güncel ve kesin tutarlar için resmi yarışma sayfasındaki 'Yarışma Ödülleri' tablosunu incele.",
+      "Yarışma Şartnamesi": "Yarışmaya özel teknik şartname, resmi yarışma sayfasında PDF olarak yayınlanmıştır.",
+      "Rapor Şablonları": "Rapor şablonları (ön tasarım raporu, sunum şablonu vb.) resmi yarışma sayfasının 'Rapor Şablonları' sekmesinde .docx/.pptx formatında yayınlanmaktadır.",
+      "Yarışma Dökümanları": "Teknik ek dokümanlar ve yarışmaya özel kurallar resmi yarışma sayfasının 'Yarışma Dokümanları' sekmesinde yayınlanmaktadır.",
+      "Yarışma Grubu": "Şartnamede yer almayan sorular için resmi yarışma sayfasındaki Google Grup bağlantısından ilgili mail grubuna katılman gerekiyor; sorular ve cevaplar tüm grup üyelerine açık şekilde paylaşılıyor.",
+      "Yarışma Destekleri": "Finalist takımlara malzeme desteği, mentorluk, teknik gezi, eğitim programları ve Teknolojinin Milli Takımları Destek Programı kapsamında ulaşım/konaklama desteği sağlanmaktadır."
+    },
+    "İleri Otonom Sistemler Tasarım ve Operasyon Yarışması": {
+      "url": "https://www.teknofest.org/tr/yarismalar/ileri-otonom-sistemler-tasarim-ve-operasyon-yarismasi/",
+      "verified": true,
+      "Yarışma Hakkında": "İleri düzey otonom sistemlerin tasarımı, entegrasyonu ve saha operasyonlarına yönelik çözümlerin geliştirilmesini amaçlayan yarışmadır.",
+      "Derece Listesi": "Dereceye giren takımlar, yarışma değerlendirme takvimi tamamlandıktan sonra KYS paneli ve resmi yarışma sayfası üzerinden ilan edilir.",
+      "Yarışma Takvimi": [
+        {
+          "asama": "TEKNOFEST 2026 Genel Yarışma Son Başvuru Tarihi",
+          "tarih": "2026-02-28 23:59:59"
+        }
+      ],
+      "Yarışma Ödülleri": "Ödül tutarları kategoriye göre değişmektedir (birden fazla alt kategori olabilir); güncel ve kesin tutarlar için resmi yarışma sayfasındaki 'Yarışma Ödülleri' tablosunu incele.",
+      "Yarışma Şartnamesi": "Yarışmaya özel teknik şartname, resmi yarışma sayfasında PDF olarak yayınlanmıştır.",
+      "Rapor Şablonları": "Rapor şablonları (ön tasarım raporu, sunum şablonu vb.) resmi yarışma sayfasının 'Rapor Şablonları' sekmesinde .docx/.pptx formatında yayınlanmaktadır.",
+      "Yarışma Dökümanları": "Teknik ek dokümanlar ve yarışmaya özel kurallar resmi yarışma sayfasının 'Yarışma Dokümanları' sekmesinde yayınlanmaktadır.",
+      "Yarışma Grubu": "Şartnamede yer almayan sorular için resmi yarışma sayfasındaki Google Grup bağlantısından ilgili mail grubuna katılman gerekiyor; sorular ve cevaplar tüm grup üyelerine açık şekilde paylaşılıyor.",
+      "Yarışma Destekleri": "Finalist takımlara malzeme desteği, mentorluk, teknik gezi, eğitim programları ve Teknolojinin Milli Takımları Destek Programı kapsamında ulaşım/konaklama desteği sağlanmaktadır."
+    },
+    "Maden Teknolojileri Yarışması": {
+      "url": "https://www.teknofest.org/tr/yarismalar/maden-teknolojileri-yarismasi/",
+      "verified": true,
+      "Yarışma Hakkında": "Madencilik süreçlerinde verimlilik, güvenlik ve sürdürülebilirliği artıran teknolojik çözümlerin geliştirilmesini hedefleyen yarışmadır.",
+      "Derece Listesi": "Dereceye giren takımlar, yarışma değerlendirme takvimi tamamlandıktan sonra KYS paneli ve resmi yarışma sayfası üzerinden ilan edilir.",
+      "Yarışma Takvimi": [
+        {
+          "asama": "TEKNOFEST 2026 Genel Yarışma Son Başvuru Tarihi",
+          "tarih": "2026-02-28 23:59:59"
+        }
+      ],
+      "Yarışma Ödülleri": "Ödül tutarları kategoriye göre değişmektedir (birden fazla alt kategori olabilir); güncel ve kesin tutarlar için resmi yarışma sayfasındaki 'Yarışma Ödülleri' tablosunu incele.",
+      "Yarışma Şartnamesi": "Yarışmaya özel teknik şartname, resmi yarışma sayfasında PDF olarak yayınlanmıştır.",
+      "Rapor Şablonları": "Rapor şablonları (ön tasarım raporu, sunum şablonu vb.) resmi yarışma sayfasının 'Rapor Şablonları' sekmesinde .docx/.pptx formatında yayınlanmaktadır.",
+      "Yarışma Dökümanları": "Teknik ek dokümanlar ve yarışmaya özel kurallar resmi yarışma sayfasının 'Yarışma Dokümanları' sekmesinde yayınlanmaktadır.",
+      "Yarışma Grubu": "Şartnamede yer almayan sorular için resmi yarışma sayfasındaki Google Grup bağlantısından ilgili mail grubuna katılman gerekiyor; sorular ve cevaplar tüm grup üyelerine açık şekilde paylaşılıyor.",
+      "Yarışma Destekleri": "Finalist takımlara malzeme desteği, mentorluk, teknik gezi, eğitim programları ve Teknolojinin Milli Takımları Destek Programı kapsamında ulaşım/konaklama desteği sağlanmaktadır."
+    },
+    "Çip Tasarım Yarışması": {
+      "url": "https://www.teknofest.org/tr/yarismalar/cip-tasarim-yarismasi/",
+      "verified": true,
+      "Yarışma Hakkında": "Entegre devre (çip) tasarımı alanında özgün donanım tasarımlarının geliştirilmesini amaçlayan yarışmadır.",
+      "Derece Listesi": "Dereceye giren takımlar, yarışma değerlendirme takvimi tamamlandıktan sonra KYS paneli ve resmi yarışma sayfası üzerinden ilan edilir.",
+      "Yarışma Takvimi": [
+        {
+          "asama": "TEKNOFEST 2026 Genel Yarışma Son Başvuru Tarihi",
+          "tarih": "2026-02-28 23:59:59"
+        }
+      ],
+      "Yarışma Ödülleri": "Ödül tutarları kategoriye göre değişmektedir (birden fazla alt kategori olabilir); güncel ve kesin tutarlar için resmi yarışma sayfasındaki 'Yarışma Ödülleri' tablosunu incele.",
+      "Yarışma Şartnamesi": "Yarışmaya özel teknik şartname, resmi yarışma sayfasında PDF olarak yayınlanmıştır.",
+      "Rapor Şablonları": "Rapor şablonları (ön tasarım raporu, sunum şablonu vb.) resmi yarışma sayfasının 'Rapor Şablonları' sekmesinde .docx/.pptx formatında yayınlanmaktadır.",
+      "Yarışma Dökümanları": "Teknik ek dokümanlar ve yarışmaya özel kurallar resmi yarışma sayfasının 'Yarışma Dokümanları' sekmesinde yayınlanmaktadır.",
+      "Yarışma Grubu": "Şartnamede yer almayan sorular için resmi yarışma sayfasındaki Google Grup bağlantısından ilgili mail grubuna katılman gerekiyor; sorular ve cevaplar tüm grup üyelerine açık şekilde paylaşılıyor.",
+      "Yarışma Destekleri": "Finalist takımlara malzeme desteği, mentorluk, teknik gezi, eğitim programları ve Teknolojinin Milli Takımları Destek Programı kapsamında ulaşım/konaklama desteği sağlanmaktadır."
+    },
+    "İnsansız Su Altı Sistemleri Yarışması": {
+      "url": "https://www.teknofest.org/tr/yarismalar/insansiz-su-alti-sistemleri-yarismasi/",
+      "verified": true,
+      "Yarışma Hakkında": "Su altında otonom görev icra edebilen insansız araçların tasarlanıp geliştirilmesini hedefleyen yarışmadır.",
+      "Derece Listesi": "Dereceye giren takımlar, yarışma değerlendirme takvimi tamamlandıktan sonra KYS paneli ve resmi yarışma sayfası üzerinden ilan edilir.",
+      "Yarışma Takvimi": [
+        {
+          "asama": "TEKNOFEST 2026 Genel Yarışma Son Başvuru Tarihi",
+          "tarih": "2026-02-28 23:59:59"
+        }
+      ],
+      "Yarışma Ödülleri": "Ödül tutarları kategoriye göre değişmektedir (birden fazla alt kategori olabilir); güncel ve kesin tutarlar için resmi yarışma sayfasındaki 'Yarışma Ödülleri' tablosunu incele.",
+      "Yarışma Şartnamesi": "Yarışmaya özel teknik şartname, resmi yarışma sayfasında PDF olarak yayınlanmıştır.",
+      "Rapor Şablonları": "Rapor şablonları (ön tasarım raporu, sunum şablonu vb.) resmi yarışma sayfasının 'Rapor Şablonları' sekmesinde .docx/.pptx formatında yayınlanmaktadır.",
+      "Yarışma Dökümanları": "Teknik ek dokümanlar ve yarışmaya özel kurallar resmi yarışma sayfasının 'Yarışma Dokümanları' sekmesinde yayınlanmaktadır.",
+      "Yarışma Grubu": "Şartnamede yer almayan sorular için resmi yarışma sayfasındaki Google Grup bağlantısından ilgili mail grubuna katılman gerekiyor; sorular ve cevaplar tüm grup üyelerine açık şekilde paylaşılıyor.",
+      "Yarışma Destekleri": "Finalist takımlara malzeme desteği, mentorluk, teknik gezi, eğitim programları ve Teknolojinin Milli Takımları Destek Programı kapsamında ulaşım/konaklama desteği sağlanmaktadır."
+    },
+    "İnsansız Kara Aracı Yarışması": {
+      "url": "https://www.teknofest.org/tr/yarismalar/insansiz-kara-araci-yarismasi/",
+      "verified": true,
+      "Yarışma Hakkında": "Otonom navigasyon ve görev icra yeteneğine sahip insansız kara araçlarının geliştirilmesini amaçlayan yarışmadır.",
+      "Derece Listesi": "Dereceye giren takımlar, yarışma değerlendirme takvimi tamamlandıktan sonra KYS paneli ve resmi yarışma sayfası üzerinden ilan edilir.",
+      "Yarışma Takvimi": [
+        {
+          "asama": "TEKNOFEST 2026 Genel Yarışma Son Başvuru Tarihi",
+          "tarih": "2026-02-28 23:59:59"
+        }
+      ],
+      "Yarışma Ödülleri": "Ödül tutarları kategoriye göre değişmektedir (birden fazla alt kategori olabilir); güncel ve kesin tutarlar için resmi yarışma sayfasındaki 'Yarışma Ödülleri' tablosunu incele.",
+      "Yarışma Şartnamesi": "Yarışmaya özel teknik şartname, resmi yarışma sayfasında PDF olarak yayınlanmıştır.",
+      "Rapor Şablonları": "Rapor şablonları (ön tasarım raporu, sunum şablonu vb.) resmi yarışma sayfasının 'Rapor Şablonları' sekmesinde .docx/.pptx formatında yayınlanmaktadır.",
+      "Yarışma Dökümanları": "Teknik ek dokümanlar ve yarışmaya özel kurallar resmi yarışma sayfasının 'Yarışma Dokümanları' sekmesinde yayınlanmaktadır.",
+      "Yarışma Grubu": "Şartnamede yer almayan sorular için resmi yarışma sayfasındaki Google Grup bağlantısından ilgili mail grubuna katılman gerekiyor; sorular ve cevaplar tüm grup üyelerine açık şekilde paylaşılıyor.",
+      "Yarışma Destekleri": "Finalist takımlara malzeme desteği, mentorluk, teknik gezi, eğitim programları ve Teknolojinin Milli Takımları Destek Programı kapsamında ulaşım/konaklama desteği sağlanmaktadır."
+    },
+    "İnsansız Deniz Aracı Yarışması": {
+      "url": "https://www.teknofest.org/tr/yarismalar/insansiz-deniz-araci-yarismasi/",
+      "verified": true,
+      "Yarışma Hakkında": "Deniz yüzeyinde otonom görev icra edebilen insansız deniz araçlarının tasarlanıp geliştirilmesini hedefleyen yarışmadır.",
+      "Derece Listesi": "Dereceye giren takımlar, yarışma değerlendirme takvimi tamamlandıktan sonra KYS paneli ve resmi yarışma sayfası üzerinden ilan edilir.",
+      "Yarışma Takvimi": [
+        {
+          "asama": "TEKNOFEST 2026 Genel Yarışma Son Başvuru Tarihi",
+          "tarih": "2026-02-28 23:59:59"
+        }
+      ],
+      "Yarışma Ödülleri": "Ödül tutarları kategoriye göre değişmektedir (birden fazla alt kategori olabilir); güncel ve kesin tutarlar için resmi yarışma sayfasındaki 'Yarışma Ödülleri' tablosunu incele.",
+      "Yarışma Şartnamesi": "Yarışmaya özel teknik şartname, resmi yarışma sayfasında PDF olarak yayınlanmıştır.",
+      "Rapor Şablonları": "Rapor şablonları (ön tasarım raporu, sunum şablonu vb.) resmi yarışma sayfasının 'Rapor Şablonları' sekmesinde .docx/.pptx formatında yayınlanmaktadır.",
+      "Yarışma Dökümanları": "Teknik ek dokümanlar ve yarışmaya özel kurallar resmi yarışma sayfasının 'Yarışma Dokümanları' sekmesinde yayınlanmaktadır.",
+      "Yarışma Grubu": "Şartnamede yer almayan sorular için resmi yarışma sayfasındaki Google Grup bağlantısından ilgili mail grubuna katılman gerekiyor; sorular ve cevaplar tüm grup üyelerine açık şekilde paylaşılıyor.",
+      "Yarışma Destekleri": "Finalist takımlara malzeme desteği, mentorluk, teknik gezi, eğitim programları ve Teknolojinin Milli Takımları Destek Programı kapsamında ulaşım/konaklama desteği sağlanmaktadır."
+    },
+    "Roket Yarışması": {
+      "url": "https://www.teknofest.org/tr/yarismalar/roket-yarismasi/",
+      "verified": true,
+      "Yarışma Hakkında": "Öğrencilerin uzay teknolojilerine ilgisini artırıp kabiliyetlerini geliştirmeyi amaçlayan yarışma; A Grubu (roket uçuşu, 7 kategori) ve B Grubu (roket motoru/kontrol sistemi geliştirme, 4 kategori) olmak üzere toplam 11 kategoride düzenlenir.",
+      "Derece Listesi": "Dereceye giren takımlar, yarışma değerlendirme takvimi tamamlandıktan sonra KYS paneli ve resmi yarışma sayfası üzerinden ilan edilir.",
+      "Yarışma Takvimi": [
+        {
+          "asama": "Tüm Yarışmacılar için Son Başvuru Tarihi",
+          "tarih": "2026-02-28 23:59:59"
+        },
+        {
+          "asama": "A Grubu Ön Tasarım Raporu (ÖTR) Teslimi",
+          "tarih": "2026-03-02 23:59:59"
+        },
+        {
+          "asama": "A Grubu Kritik Tasarım Raporu (KTR) ve Test Videoları Teslimi",
+          "tarih": "2026-06-01 23:59:59"
+        },
+        {
+          "asama": "B Grubu ÖTR Teslimi",
+          "tarih": "2026-05-28 23:59:59"
+        },
+        {
+          "asama": "A Grubu Atışa Hazırlık Raporu (AHR) Son Teslim Tarihi",
+          "tarih": "2026-07-31 23:59:59"
+        },
+        {
+          "asama": "A Grubu Yarışma Tarihi ve Lokasyonu (7-13 Eylül 2026, Aksaray Hisar Atış Alanı)",
+          "tarih": "2026-09-07 00:00:00"
+        },
+        {
+          "asama": "B Grubu KTR Teslimi",
+          "tarih": "2026-09-15 23:59:59"
+        }
+      ],
+      "Yarışma Ödülleri": "Kategoriye göre değişir — örnek: Lise Kategorisi 180.000/160.000/140.000 TL, Yüksek İrtifa 220.000/200.000/180.000 TL, Uluslararası Kategori 5.000/4.500/4.000 USD (1./2./3.). Tüm 11 kategorinin güncel ödülleri resmi sayfada listelidir.",
+      "Yarışma Şartnamesi": "Yarışmaya özel teknik şartname, resmi yarışma sayfasında PDF olarak yayınlanmıştır.",
+      "Rapor Şablonları": "A ve B Grubu için ayrı Atışa Hazırlık Raporu (AHR) ve Ön Tasarım Raporu (ÖTR) şablonları resmi sayfada .docx formatında yayınlanmıştır.",
+      "Yarışma Dökümanları": "Teknik ek dokümanlar ve yarışmaya özel kurallar resmi yarışma sayfasının 'Yarışma Dokümanları' sekmesinde yayınlanmaktadır.",
+      "Yarışma Grubu": "Şartnamede yer almayan sorular için resmi yarışma sayfasındaki Google Grup bağlantısından ilgili mail grubuna katılman gerekiyor; sorular ve cevaplar tüm grup üyelerine açık şekilde paylaşılıyor.",
+      "Yarışma Destekleri": "Finalist takımlara malzeme desteği, mentorluk, teknik gezi, eğitim programları ve Teknolojinin Milli Takımları Destek Programı kapsamında ulaşım/konaklama desteği sağlanmaktadır."
+    },
+    "Tarım Teknolojileri Yarışması": {
+      "url": "https://www.teknofest.org/tr/yarismalar/tarim-teknolojileri-yarismasi/",
+      "verified": true,
+      "Yarışma Hakkında": "Tarım süreçlerini iyileştiren, teknoloji entegrasyonuyla sürdürülebilir, yenilikçi ve çevre dostu çözümler üreten proje geliştirmeyi hedefleyen yarışmadır; lise ve üniversite/mezun/girişim seviyelerinde düzenlenir.",
+      "Derece Listesi": "Dereceye giren takımlar, yarışma değerlendirme takvimi tamamlandıktan sonra KYS paneli ve resmi yarışma sayfası üzerinden ilan edilir.",
+      "Yarışma Takvimi": [
+        {
+          "asama": "Yarışma Son Başvuru Tarihi",
+          "tarih": "2026-02-28 23:59:59"
+        },
+        {
+          "asama": "Proje Ön Değerlendirme Formu Son Teslim Tarihi",
+          "tarih": "2026-03-31 17:00:00"
+        },
+        {
+          "asama": "Proje Sunumu Son Teslim Tarihi",
+          "tarih": "2026-07-01 17:00:00"
+        },
+        {
+          "asama": "Finalistlerin Açıklanması",
+          "tarih": "2026-08-05 23:59:59"
+        },
+        {
+          "asama": "Yarışma Final Tarihi (30 Eylül-4 Ekim 2026, Şanlıurfa Havalimanı)",
+          "tarih": "2026-09-30 00:00:00"
+        }
+      ],
+      "Yarışma Ödülleri": "Lise Seviyesi: 90.000/80.000/70.000 TL, Üniversite ve Üzeri Seviyesi: 100.000/90.000/80.000 TL (1./2./3.).",
+      "Yarışma Şartnamesi": "Yarışmaya özel teknik şartname, resmi yarışma sayfasında PDF olarak yayınlanmıştır.",
+      "Rapor Şablonları": "Proje sunum şablonu resmi sayfada .pptx formatında yayınlanmıştır.",
+      "Yarışma Dökümanları": "Teknik ek dokümanlar ve yarışmaya özel kurallar resmi yarışma sayfasının 'Yarışma Dokümanları' sekmesinde yayınlanmaktadır.",
+      "Yarışma Grubu": "Şartnamede yer almayan sorular için resmi yarışma sayfasındaki Google Grup bağlantısından ilgili mail grubuna katılman gerekiyor; sorular ve cevaplar tüm grup üyelerine açık şekilde paylaşılıyor.",
+      "Yarışma Destekleri": "Finalist takımlara malzeme desteği, mentorluk, teknik gezi, eğitim programları ve Teknolojinin Milli Takımları Destek Programı kapsamında ulaşım/konaklama desteği sağlanmaktadır."
+    }
+  },
+  "unverified_competitions": []
+}

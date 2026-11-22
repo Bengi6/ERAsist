@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "kategori": "Roket Yarışması",
+    "bilgi_turu": "Yarışma Ödülleri",
+    "soru": "Takım kaptanımızı değiştirmek istiyoruz. Yarışma finalinden hemen önce bunu yapabilir miyiz?",
+    "yarismaci": "Bengisu Altun",
+    "email": "bengiialtun@gmail.com",
+    "durum": "yanitlandi",
+    "cevap": "dohşvhoşdvşhow",
+    "olusturma_tarihi": "2026-08-26T17:36:11",
+    "yanit_tarihi": "2026-10-23T16:03:31"
+  },
+  {
+    "id": 2,
+    "kategori": "Çip Tasarım Yarışması",
+    "bilgi_turu": "Yarışma Hakkında",
+    "soru": "Çip tasarım yarışmasına katılmak istiyoruz ekibimle. Ancak ekip üye sayımız 7. Bir istisna yapılabilir mi acaba?",
+    "yarismaci": "Ziyaretçi Kullanıcı",
+    "email": "ziyaretci@teknofest.org",
+    "durum": "yanitlandi",
+    "cevap": "Malesef. Şartnamede yazanlar hakkında bir istisna söz konusu olmamaktadır.",
+    "olusturma_tarihi": "2026-10-23T22:17:18",
+    "yanit_tarihi": "2026-10-23T22:22:37"
+  }
+]
