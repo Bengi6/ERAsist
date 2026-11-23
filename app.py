@@ -1,3 +1,4 @@
+import os
 import re
 import time
 from datetime import datetime
@@ -30,12 +31,16 @@ st.set_page_config(page_title="TEKNOFEST ERAsist", page_icon="🚀", layout="wid
 # GEMINI API AYARLARI 
 @st.cache_resource(show_spinner=False)
 def get_gemini_model():
-    api_key = st.secrets.get("GEMINI_API_KEY")
+    api_key = os.environ.get("GEMINI_API_KEY")
+    if not api_key:
+        try:
+            api_key = st.secrets.get("GEMINI_API_KEY")
+        except Exception:
+            api_key = None
     if not api_key:
         return None
     genai.configure(api_key=api_key)
     return genai.GenerativeModel("gemini-2.5-flash")
-
 model = get_gemini_model()
 
 data = load_teknofest_data()
