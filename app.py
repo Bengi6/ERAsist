@@ -1,5 +1,4 @@
 import os
-import re
 import time
 from datetime import datetime
 import google.generativeai as genai
@@ -102,9 +101,21 @@ rol = "Yarışmacı" if "Yarışmacı" in rol_secim else "Destek Ekibi"
 if rol == "Destek Ekibi":
     sifre = st.sidebar.text_input("🔑 Destek Ekibi Şifresi:", type="password")
     
-    # Şifre "admin123" değilse paneli yüklemeyi durdur
-    if sifre != "admin123":
-        st.warning("🚨 Destek paneline erişmek için şifre girmelisiniz.")
+if rol == "Destek Ekibi":
+    gercek_sifre = os.environ.get("ADMIN_PASSWORD")
+    if not gercek_sifre:
+        try:
+            gercek_sifre = st.secrets.get("ADMIN_PASSWORD")
+        except Exception:
+            gercek_sifre = None
+
+    if not gercek_sifre:
+        st.error("⚠️ ADMIN_PASSWORD tanımlı değil.")
+        st.stop()
+
+    sifre = st.sidebar.text_input("🔑 Destek Ekibi Şifresi:", type="password")
+    if sifre != gercek_sifre:
+        st.warning("🚨 Destek paneline erişmek için doğru şifreyi girmelisiniz.")
         st.stop()
 
 # Arka planda kullanılacak standart kullanıcı bilgisi 
