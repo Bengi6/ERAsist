@@ -108,14 +108,13 @@ if rol == "Destek Ekibi":
             gercek_sifre = None
 
     if not gercek_sifre:
-        st.error("⚠️ ADMIN_PASSWORD tanımlı değil.")
+        st.error("ADMIN_PASSWORD tanımlı değil.")
         st.stop()
+
+    sifre = st.sidebar.text_input("🔑 Destek Ekibi Şifresi:", type="password", key="destek_sifre_input")
 
     if sifre != gercek_sifre:
-        st.warning("🚨 Destek paneline erişmek için doğru şifreyi girmelisiniz.")
-        st.stop()
-
-
+    
 st.session_state.user_info = {
     "ad": "Ziyaretçi",
     "soyad": "Kullanıcı",
