@@ -98,6 +98,14 @@ rol_secim = st.sidebar.radio(
 
 rol = "Yarışmacı" if "Yarışmacı" in rol_secim else "Destek Ekibi"
 
+if "user_info" not in st.session_state:
+    st.session_state.user_info = {
+        "ad": "Ziyaretçi",
+        "soyad": "Kullanıcı",
+        "email": "ziyaretci@teknofest.org",
+        "rol": rol
+    }
+
 if rol == "Destek Ekibi":
     gercek_sifre = os.environ.get("ADMIN_PASSWORD")
     if not gercek_sifre:
