@@ -97,6 +97,7 @@ rol_secim = st.sidebar.radio(
 )
 
 rol = "Yarışmacı" if "Yarışmacı" in rol_secim else "Destek Ekibi"
+sifre = st.sidebar.text_input("🔑 Destek Ekibi Şifresi:", type="password", key="destek_sifre_input")
 
 if rol == "Destek Ekibi":
     gercek_sifre = os.environ.get("ADMIN_PASSWORD")
