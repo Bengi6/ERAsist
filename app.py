@@ -113,12 +113,11 @@ if rol == "Destek Ekibi":
     sifre = st.sidebar.text_input("🔑 Destek Ekibi Şifresi:", type="password", key="destek_sifre_input")
 
     if sifre != gercek_sifre:
-    
-st.session_state.user_info = {
-    "ad": "Ziyaretçi",
-    "soyad": "Kullanıcı",
-    "email": "ziyaretci@teknofest.org",
-    "rol": rol
+        st.session_state.user_info = {
+        "ad": "Ziyaretçi",
+        "soyad": "Kullanıcı",
+        "email": "ziyaretci@teknofest.org",
+        "rol": rol
 }
 user_info = st.session_state.user_info
 
