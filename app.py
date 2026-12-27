@@ -38,8 +38,8 @@ def get_gemini_model():
             api_key = None
     if not api_key:
         return None
-    genai.configure(api_key=api_key)
-    return genai.GenerativeModel("gemini-2.5-flash")
+    genai.configure(api_key=api_key, transport="rest")
+    return genai.GenerativeModel("gemini-3.8-flash")
 model = get_gemini_model()
 
 data = load_teknofest_data()
@@ -75,7 +75,7 @@ st.markdown(
     f"""
     <div class="teknofest-hero">
         <img src="{logo_url}" class="teknofest-logo-img" alt="TEKNOFEST Logo">
-        <h1 class="hero-title">ERAsist</h1>
+        <h1 class="hero-title">ERAsist - Bengisu Altun</h1>
         <p class="hero-subtitle">Yalnızca doğrulanmış yanıtlar.</p>
     </div>
     """,
@@ -97,7 +97,7 @@ rol_secim = st.sidebar.radio(
 )
 
 rol = "Yarışmacı" if "Yarışmacı" in rol_secim else "Destek Ekibi"
-    
+
 if rol == "Destek Ekibi":
     gercek_sifre = os.environ.get("ADMIN_PASSWORD")
     if not gercek_sifre:
@@ -110,12 +110,11 @@ if rol == "Destek Ekibi":
         st.error("⚠️ ADMIN_PASSWORD tanımlı değil.")
         st.stop()
 
-    sifre = st.sidebar.text_input("🔑 Destek Ekibi Şifresi:", type="password")
     if sifre != gercek_sifre:
         st.warning("🚨 Destek paneline erişmek için doğru şifreyi girmelisiniz.")
         st.stop()
 
-# Arka planda kullanılacak standart kullanıcı bilgisi 
+
 st.session_state.user_info = {
     "ad": "Ziyaretçi",
     "soyad": "Kullanıcı",
@@ -137,7 +136,7 @@ tabs = st.tabs(tab_labels)
 # YARIŞMACI ASİSTANI SAYFASI
 if rol == "Yarışmacı":
     with tabs[0]:
-        st.markdown("<h2 class='centered-header'>💬 TEKNOFEST YARIŞMACI ASİSTANI</h2>", unsafe_allow_html=True)
+        st.markdown("<h2 class='centered-header'>💬 TEKNOFEST YARISMACI ASİSTANI</h2>", unsafe_allow_html=True)
 
         sss_sayisi = len(load_sss())
         dogrulanmis_sayisi = len(data.get("competitions", {}))
