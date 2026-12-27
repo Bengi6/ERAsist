@@ -114,11 +114,14 @@ if rol == "Destek Ekibi":
 
     if sifre != gercek_sifre:
         st.session_state.user_info = {
-        "ad": "Ziyaretçi",
-        "soyad": "Kullanıcı",
-        "email": "ziyaretci@teknofest.org",
-        "rol": rol
-}
+            "ad": "Ziyaretçi",
+            "soyad": "Kullanıcı",
+            "email": "ziyaretci@teknofest.org",
+            "rol": rol
+        }
+        st.warning("Lütfen geçerli Destek Ekibi şifresini girin.")
+        st.stop()
+
 user_info = st.session_state.user_info
 
 st.divider()
